@@ -12,6 +12,7 @@ sudo apt-get -y install imagemagick
 sudo apt-get -y install git git-lfs
 sudo apt-get -y install libopencv-dev  python3-opencv
 sudo pip3 install spidev
+sudo apt-get -y install bluetooth bluez bluez-tools libglib2.0-dev
 
 cd "$INSTALL_DIR"
 python3 -m venv venv
@@ -19,6 +20,7 @@ python3 -m venv venv
 
 python -m pip install opencv_contrib_python
 python -m pip install pillow
+python -m pip install bluezero dbus-next
 
 # Following instructions taken directly from [OnnxStream repo](https://github.com/vitoplantamura/OnnxStream).
 
